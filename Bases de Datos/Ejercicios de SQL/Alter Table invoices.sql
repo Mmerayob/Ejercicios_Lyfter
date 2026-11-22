@@ -4,7 +4,7 @@
 -- Adding a NOT NULL constraint requires a DEFAULT value to prevent errors on existing rows.
 
 ALTER TABLE invoices
-	ADD buyer_phone_number BIGINTEGER NOT NULL DEFAULT 0;
+	ADD buyer_phone_number TEXT NOT NULL DEFAULT 0;
 
 ALTER TABLE invoices
 	ADD employee_code TEXT NOT NULL DEFAULT 0;
